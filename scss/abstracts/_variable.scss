@@ -1,0 +1,27 @@
+/* tenemos la combinacion de nuestras gradiantes para imagenes y texto
+ademas el breakpoint responsivo */
+
+$color-primary-blue:#2563EB ;
+$color-primary-purple:#9333EA ;
+$color-primary-cards:#DBEAFE;
+$color-footer:#4B5563;
+
+/* gradiante de la pagina */
+
+$gradient-brand: linear-gradient(to right, $color-primary-blue, $color-primary-purple);    
+
+/*gradiante banner superior*/
+
+$gradient-banner-sup: linear-gradient(to bottom, #DBEAFE, white);  
+
+/* gradiante banner medio */
+
+$gradient-banner-inf: linear-gradient(to top, #DBEAFE, white);  
+
+/* breakpoint responsivo */
+
+$breakpoints:(
+    
+    tablet: 768px,
+    desktop: 992px,
+);

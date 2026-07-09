@@ -1,0 +1,175 @@
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+@use '../abstracts' as *;
+
+/* banner final con modelo responsivo */
+.bannerFinal {
+    background: $gradient-brand;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 2rem 1.5rem;
+    border-radius: 24px;
+    margin: 1rem;
+    overflow: hidden;
+
+    @include breakpoint(tablet) {
+        padding: 3rem 2rem;
+        margin: 1.5rem;
+        gap: 24px;
+    }
+
+    @include breakpoint(desktop) {
+        flex-direction: row;
+        gap: 30px;
+        padding: 4rem 0 4rem 4rem;
+        margin: 2rem;
+    }
+
+    &__izq {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        flex: 1;
+        gap: 30px;
+        max-width: 100%;
+
+        @include breakpoint(desktop) {
+            gap: 30px;
+            max-width: 55%;
+        }
+
+    }
+
+    /* seccion de titulo y parrafo alentando al cliente a unirse a nuestra plataforma */
+    &__cont {
+
+        h2 {
+
+            color: white;
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 12px;
+
+            @include breakpoint(tablet) {
+                font-size: 28px;
+                margin-bottom: 16px;
+            }
+
+            @include breakpoint(desktop) {
+                font-size: 36px;
+                margin-bottom: 24px;
+            }
+
+        }
+
+        p {
+
+            color: white;
+            font-size: 15px;
+            font-weight: 300;
+            opacity: 0.9;
+
+            @include breakpoint(tablet) {
+                font-size: 18px;
+            }
+
+            @include breakpoint(desktop) {
+                font-size: 24px;
+            }
+        }
+    }
+
+    /* seccion de botones para demo y inscripcion */
+    &__accion {
+
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+        width: 100%;
+
+        @include breakpoint(tablet) {
+            flex-direction: row;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @include breakpoint(desktop) {
+            gap: 7rem;
+        }
+
+
+    }
+
+    &__boton {
+        border-radius: 50px;
+
+        @include breakpoint(tablet) {
+            width: auto;
+        }
+
+        &--primary {
+            .btn {
+                background-color: white;
+                color: $color-primary-blue;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                border-radius: 50px;
+            }
+
+            &:hover {
+
+                background-color: #f0f0f0;
+                box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+                transform: translate(-2px);
+            }
+
+        }
+
+        &--secondary {
+            .btn {
+                background-color: transparent;
+                border: 2px solid white;
+                color: white;
+                cursor: pointer;
+                transition: all 0.3s ease;
+
+                &:hover {
+                    background-color: white; // Se rellena de blanco
+                    color: $color-primary-blue; // El texto toma el color de marca
+                    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+                    transform: translateY(-2px);
+                }
+            }
+        }
+
+    }
+
+    /* imagen referencial   */
+    &__img {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+
+
+        img {
+            max-width: 70%;
+            height: auto;
+            display: block;
+            border-radius: 24px;
+            cursor: pointer;
+            transition: transform 0.5s ease;
+
+            @include breakpoint(desktop) {
+                max-width: 40%;
+            }
+
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+    }
+}

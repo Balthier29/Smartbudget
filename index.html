@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBudget</title>
+
+    <!-- Link Font Awesome (Iconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Estilos Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Estilos CSS y SCSS -->
+    <link rel="stylesheet" href="/css/main.css">
+
+</head>
+
+<body>
+
+    <!-- logo principal, barra de navegacion y botones de acceso -->
+    <header class="site-header navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <div class="logo">
+                <div class="logo__icon"></div>
+                <h1>SmartBudget</h1>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <nav class="menu">
+                    <ul>
+                        <li><a href="#caracteristicas">Características</a></li>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                        <li><a href="#testimonios">Testimonio</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+                <div class="botonaut">
+                    <button class="botonaut__btn">Iniciar Sesíon</button>
+                    <button class="botonaut__btn botonaut__btn--gradient">Empezar Gratis</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- banner principal donde mostramos la bondad del producto con imagen llamativa -->
+    <main>
+        <section class="banner">
+            <div class="banner__content">
+                <h2>Gestiona tus finanzas <br>de forma <span class="text-gradient">inteligente</span></h2>
+            </div>
+
+            <div class="banner__image">
+                <img src="/assets/img/demoapp.png" alt="demoapp">
+            </div>
+        </section>
+        <section class="info">
+            <h2 class="info__titulo">Todo lo que necesitas para gestionar tu dinero</h2>
+            <p>Características diseñadas para simplificar tu vida financiera y ayudarte a alcanzar
+                tus objetivos.</p>
+        </section>
+
+        <!-- Cards -->
+        <section class="beneficios-container" id="beneficios">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="beneficios-container__card">
+                        <div class="beneficios-container__card-icon">
+                            <i class="fa-solid fa-credit-card" style="color: white;"></i>
+                        </div>
+                        <h3>Pagos instantáneos</h3>
+                        <p>Envía y recibe dinero al instante con nuestra tecnología de transferencia en tiempo real.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="beneficios-container__card">
+                        <div class="beneficios-container__card-icon">
+                            <i class="fa-solid fa-shield-halved" style="color: white;"></i>
+                        </div>
+                        <h3>Seguridad Bancaria</h3>
+                        <p>Protección de nivel bancario con encriptación de extremo a extremo y autenticación
+                            biométrica.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="beneficios-container__card">
+                        <div class="beneficios-container__card-icon">
+                            <i class="fa-solid fa-bolt" style="color: white;"></i>
+                        </div>
+                        <h3>Automatización Inteligente</h3>
+                        <p>Ahorra automáticamente con reglas personalizadas y alcanza tus metas financieras más rápido.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="beneficios-container__card">
+                        <div class="beneficios-container__card-icon">
+                            <i class="fa-solid fa-arrow-trend-up" style="color: white;"></i>
+                        </div>
+                        <h3>Inversiones Simples</h3>
+                        <p>Invierte tu dinero de forma inteligente con portafolios diversificados y bajo riesgo.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="beneficios-container__card">
+                        <div class="beneficios-container__card-icon">
+                            <i class="fa-solid fa-globe" style="color: white;"></i>
+                        </div>
+                        <h3>Multi-monedas</h3>
+                        <p>Opera con más de 50 monedas distintas con tasas de cambios competitivas y sin comisiones
+                            ocultas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="beneficios-container__card">
+                        <div class="beneficios-container__card-icon">
+                            <i class="fa-solid fa-mobile-screen-button" style="color: white;"></i>
+                        </div>
+                        <h3>App Móvil</h3>
+                        <p>Gestiona tus finanzas desde cualquier lugar con nuestra app intuitiva para iOS y Android.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner en el medio -->
+        <section class="bannermedio" id="caracteristicas">
+            <div class="bannermedio__img">
+                <img src="/assets/img/grafico.png" alt="grafico">
+            </div>
+            <div class="bannermedio__content">
+                <h2>Resultados que hablan por sí mismo</h2>
+                <p>Miles de usuarios han transformado su vida financiera con nuestra plataforma, únete a ellos y
+                    comienza a ver resultados desde el primer día.</p>
+            </div>
+            <div class="bannermedio__cards">
+                <div class="bannermedio__card">
+                    <h3 class="text-gradient">98%</h3>
+                    <p>Satisfacción de clientes</p>
+                </div>
+                <div class="bannermedio__card">
+                    <h3 class="text-gradient">2.5x</h3>
+                    <p>Crecimiento promedio de ahorros e inversiones.</p>
+                </div>
+                <div class="bannermedio__card">
+                    <h3 class="text-gradient">24/7</h3>
+                    <p>Soporte al cliente</p>
+                </div>
+                <div class="bannermedio__card">
+                    <h3 class="text-gradient">$0</h3>
+                    <p>Comisiones ocultas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reseña de cliente -->
+        <section class="res-clientes" id="testimonios">
+            <div class="res-clientes__info">
+                <h2 class="res-clientes__info-title">Lo que dicen nuestros usuarios</h2>
+                <p class="res-clientes__info-descripcion">Miles de personas confían en SmartBudget para gestionar sus
+                    finanzas diarias.</p>
+            </div>
+            <div class="res-clientes__cards">
+                <div class="res-clientes__card">
+                    <div class="res-clientes__star">
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                    </div>
+                    <div class="res-clientes__testi">
+                        <p>"SmartBudget ha revolucionado la forma en que manejo mis finanzas. La automatización de
+                            ahorros
+                            me ha permitido alcanzar mis metas más rápido de lo que imaginé."</p>
+                    </div>
+                    <div class="res-clientes__autor">
+                        <img src="/assets/img/mariagarcia.png" alt="testigoMaria">
+                        <div class="res-clientes__autor-info">
+                            <h4>María García</h4>
+                            <p>Emprendedora</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="res-clientes__card">
+                    <div class="res-clientes__star">
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                    </div>
+                    <div class="res-clientes__testi">
+                        <p>"La mejor app fintech que he usado. Interfaz intuitiva, seguridad de primer nivel y funciones
+                            que realmente necesito. Totalmente recomendada."</p>
+                    </div>
+                    <div class="res-clientes__autor">
+                        <img src="/assets/img/carlosrodriguez.png" alt="testigoCarlos">
+                        <div class="res-clientes__autor-info">
+                            <h4>Carlos Rodríguez</h4>
+                            <p>Desarrollador</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="res-clientes__card">
+                    <div class="res-clientes__star">
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                        <i class="fa-solid fa-star res-clientes__star-icon"></i>
+                    </div>
+                    <div class="res-clientes__testi">
+                        <p>"Me encanta poder invertir de forma simple y segura. Los reportes financieros me ayudan a
+                            tomar mejores decisiones con mi dinero."</p><br>
+                    </div>
+                    <div class="res-clientes__autor">
+                        <img src="/assets/img/anamartinez.png" alt="testigoAna">
+                        <div class="res-clientes__autor-info">
+                            <h4>Ana Martínez</h4>
+                            <p>Diseñadora</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- banner final -->
+        <section class="bannerFinal">
+            <div class="bannerFinal__izq">
+                <div class="bannerFinal__cont">
+                    <h2>¿Listo para transformar tus finanzas?</h2>
+                    <p>Únete a miles de usuarios que ya están ahorrando más, invirtiendo mejor y viviendo sin estrés
+                        financiero.</p>
+                </div>
+                <div class="bannerFinal__accion">
+                    <div class="bannerFinal__boton bannerFinal__boton--primary">
+                        <button class="btn btn-primary">Crear Cuenta Gratis <i
+                                class="fa-solid fa-arrow-right"></i></button>
+
+                    </div>
+                    <div class="bannerFinal__boton bannerFinal__boton--secondary">
+                        <button class="btn btn-secondary">Agendar Demo</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bannerFinal__img">
+                <img src="/assets/img/teamwork.png" alt="">
+            </div>
+        </section>
+
+        <!-- footer termino de pagina -->
+        <footer class="finalPag" id="contacto">
+            <div class="finalPag__logo">
+                <div class="finalPag__logo-icon"></div>
+                <h2>SmartBudget</h2>
+            </div>
+
+            <p class="finalPag__descripcion">La plataforma fintech que transforma tu <br>relación con el dinero.</p>
+            <div class="finalPag__redesS">
+                <a href="#" class="finalPag__redesS-item"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="finalPag__redesS-item"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="finalPag__redesS-item"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="finalPag__redesS-item"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div class="finalPag__copy">
+                <img src="/assets/img/logodv.png" alt="logopersonal">
+                &copy; 2026 SmartBudget. Todos los derechos reservados.
+            </div>
+        </footer>
+
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

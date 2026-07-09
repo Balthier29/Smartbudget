@@ -1,0 +1,22 @@
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+@use '../abstracts' as *;
+
+/* titulo y parrafo bajo el banner principal que invita a nuestros clientes 
+a revisar las caracteristicas mas abajo  */
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  @include section-container;
+
+  &__titulo {
+    @include section-h2;
+
+  }
+
+  p {
+    @include section-p;
+
+  }
+}

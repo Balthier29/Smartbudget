@@ -1,0 +1,132 @@
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+@use '../abstracts' as *;
+
+/* seccion responsiva de nuestro header */
+.site-header {
+    padding: 1rem;
+
+    @include breakpoint(tablet) {
+        padding: 1rem 2rem;
+    }
+
+    .container-fluid {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+
+        @include breakpoint(desktop) {
+            gap: 3rem; 
+        }
+    }
+
+    /* logo principal y titulo de nuestra empresa */
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        &__icon {
+            width: 32px;
+            height: 32px;
+            background: $gradient-brand;
+            border-radius: 12px;
+            flex-shrink: 0;
+        }
+
+        h1 {
+            font-family: sans-serif;
+            font-weight: 800;
+            color: #111827;
+            font-size: 24px;
+
+            @include breakpoint(tablet) {
+                font-size: 36px;
+            }
+
+            margin: 0;
+        }
+    }
+
+    /* barra de navegacion incluida la forma responsiva */
+    .navbar-collapse {
+
+        &.show {
+            margin-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 100%;
+        }
+
+        @include breakpoint(desktop) {
+            margin-top: 0;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+           
+
+        }
+    }
+}
+
+.menu {
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+
+        @include breakpoint(desktop) {
+            flex-direction: row;
+            gap: 1.5rem;
+        }
+
+        li {
+            a {
+                text-decoration: none;
+                color: #333333;
+                font-weight: 500;
+
+                &:hover {
+                    color: $color-primary-blue;
+                }
+            }
+        }
+    }
+}
+
+.botonaut {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    @include breakpoint(desktop) {
+        flex-direction: row;
+    }
+
+    /* estilo para los botones */
+    &__btn {
+        background-color: transparent;
+        padding: 0.5rem 1.5rem;
+        border:1px solid black;
+        border-radius: 12px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+
+        &--gradient {
+            border: none;
+            background: $gradient-brand;
+            color: white;
+        }
+
+        &:hover{
+            box-shadow: 0 12px 16px rgba(0, 0, 0, 0.15);
+            transform: translateY(-4px);
+        }
+    }
+}

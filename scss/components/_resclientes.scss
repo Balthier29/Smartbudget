@@ -1,0 +1,106 @@
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+@use '../abstracts' as *;
+
+.res-clientes {
+    @include section-container;
+
+    &__info {
+
+        /* solo lo especifico de info  */
+        &-title {
+            @include section-h2;
+        }
+
+        &-descripcion {
+            @include section-p;
+
+        }
+    }
+
+    /* cards responsiva de la seccion testimonio */
+    &__cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+
+        @include breakpoint(tablet) {
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        @include breakpoint(desktop) {
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr;
+            gap: 30px;
+        }
+    }
+
+    /* contenedor card con los detalles de las 5 estrellas */
+    &__card {
+        display: flex;
+        flex-direction: column;
+        background-color: $color-primary-cards;
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        cursor: pointer;
+
+        &:hover {
+            box-shadow: 0 12px 16px rgba(0, 0, 0, 0.15);
+            transform: translateY(-4px);
+
+        }
+    }
+
+    &__star {
+        display: flex;
+        gap: 5px;
+        margin-bottom: 15px;
+
+        &-icon {
+            color: rgb(255, 212, 59);
+        }
+    }
+
+    /* seccion de testimonio, imagen, nombre y profesion */
+    &__testi {
+        margin-bottom: 15px;
+
+        p {
+            margin: 0;
+            line-height: 1.5;
+        }
+    }
+
+    &__autor {
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+        align-items: start;
+
+        img {
+            width: 50px;
+            height: 50px;
+            border-radius: 36px;
+            flex-shrink: 0;
+        }
+
+        &-info {
+            display: flex;
+            flex-direction: column;
+
+            h4 {
+                margin: 0;
+            }
+
+            p {
+                margin: 0;
+                font-size: 16px;
+
+            }
+
+        }
+    }
+
+}

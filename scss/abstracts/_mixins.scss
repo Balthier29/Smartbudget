@@ -1,0 +1,59 @@
+/* seccion de estilos, gradiantes y funcion breakpoint */
+
+@use 'variable' as *;
+@use 'sass:map';
+
+@mixin section-h2{
+    font-family: sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    color: #111827;
+    line-height: 1.3;
+    margin-bottom: 1rem;
+}
+
+@mixin section-p{
+    font-family: sans-serif;
+    font-size: 36px;
+    color:#4B5563 ;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+/* Gradiante para el texto */
+@mixin text-gradient {
+    background: $gradient-brand;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    }
+
+/*funcion responsiva, breakpoin*/
+@mixin breakpoint($size){
+    @if map.has-key($breakpoints, $size){
+        @media (min-width: map.get($breakpoints, $size)){
+            @content;
+        }
+    } @else {
+        @warn "El breakpoint '#{$size}' no existe en $breakpoints. usa: mobile, tablet, laptop o desktop.";
+    }
+}
+
+/* contenedor de uso standar para nuestra web y que sea responsivo segun el tamaño del dispositivo*/
+
+@mixin section-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 2rem 1.5rem; // mobile
+
+    @include breakpoint(tablet){
+        padding: 3rem 2rem;
+    }
+
+    @include breakpoint(desktop){
+        padding: 4rem 2rem; 
+        
+    }
+}

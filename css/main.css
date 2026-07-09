@@ -1,0 +1,896 @@
+@charset "UTF-8";
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* reenvia el contenido de variable y mixins para cualquiera que use
+la seccion _index.scss, sin necesidad de escribir en todos la ruta de mixin y variable */
+/* tenemos la combinacion de nuestras gradiantes para imagenes y texto
+ademas el breakpoint responsivo */
+/* gradiante de la pagina */
+/*gradiante banner superior*/
+/* gradiante banner medio */
+/* breakpoint responsivo */
+/* reenvia el contenido de variable y mixins para cualquiera que use
+la seccion _index.scss, sin necesidad de escribir en todos la ruta de mixin y variable */
+/* seccion de estilos, gradiantes y funcion breakpoint */
+/* Gradiante para el texto */
+/*funcion responsiva, breakpoin*/
+/* contenedor de uso standar para nuestra web y que sea responsivo segun el tamaño del dispositivo*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+/* seccion responsiva de nuestro header */
+.site-header {
+  padding: 1rem;
+}
+@media (min-width: 768px) {
+  .site-header {
+    padding: 1rem 2rem;
+  }
+}
+.site-header .container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+@media (min-width: 992px) {
+  .site-header .container-fluid {
+    gap: 3rem;
+  }
+}
+.site-header {
+  /* logo principal y titulo de nuestra empresa */
+}
+.site-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.site-header .logo__icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(to right, #2563EB, #9333EA);
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.site-header .logo h1 {
+  font-family: sans-serif;
+  font-weight: 800;
+  color: #111827;
+  font-size: 24px;
+}
+@media (min-width: 768px) {
+  .site-header .logo h1 {
+    font-size: 36px;
+  }
+}
+.site-header .logo h1 {
+  margin: 0;
+}
+.site-header {
+  /* barra de navegacion incluida la forma responsiva */
+}
+.site-header .navbar-collapse.show {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .site-header .navbar-collapse {
+    margin-top: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+}
+
+.menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 992px) {
+  .menu ul {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+}
+.menu ul li a {
+  text-decoration: none;
+  color: #333333;
+  font-weight: 500;
+}
+.menu ul li a:hover {
+  color: #2563EB;
+}
+
+.botonaut {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+@media (min-width: 992px) {
+  .botonaut {
+    flex-direction: row;
+  }
+}
+.botonaut {
+  /* estilo para los botones */
+}
+.botonaut__btn {
+  background-color: transparent;
+  padding: 0.5rem 1.5rem;
+  border: 1px solid black;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.botonaut__btn--gradient {
+  border: none;
+  background: linear-gradient(to right, #2563EB, #9333EA);
+  color: white;
+}
+.botonaut__btn:hover {
+  box-shadow: 0 12px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+/* contenido del banner principal y su seccion responsiva */
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 1.5rem;
+  background: linear-gradient(to bottom, #DBEAFE, white);
+  border-radius: 24px;
+  margin: 2rem;
+}
+@media (min-width: 768px) {
+  .banner {
+    padding: 3rem 2rem;
+    margin: 1.5rem;
+  }
+}
+@media (min-width: 992px) {
+  .banner {
+    flex-direction: row;
+    align-items: center;
+    padding: 4rem 2rem;
+    margin: 2rem;
+    gap: 0;
+  }
+}
+.banner {
+  /* titulo he imagen ademas de la seccion responsiva */
+}
+.banner__content {
+  flex: 1;
+}
+.banner__content h2 {
+  font-family: sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: #070707;
+  line-height: 1.2;
+}
+@media (min-width: 768px) {
+  .banner__content h2 {
+    font-size: 48px;
+  }
+}
+@media (min-width: 992px) {
+  .banner__content h2 {
+    font-size: 70px;
+  }
+}
+.banner__content h2 .text-gradient {
+  background: linear-gradient(to right, #2563EB, #9333EA);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+.banner__image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+@media (min-width: 992px) {
+  .banner__image {
+    justify-content: flex-end;
+  }
+}
+.banner__image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+/* banner final responsivo */
+.finalPag {
+  display: flex;
+  flex-direction: column;
+  background-color: #111827;
+  color: #4B5563;
+  padding: 24px 20px;
+  gap: 12px;
+}
+@media (min-width: 768px) {
+  .finalPag {
+    padding: 28px 40px;
+  }
+}
+@media (min-width: 992px) {
+  .finalPag {
+    padding: 36px 64px;
+  }
+}
+.finalPag {
+  /* logo oficial de la pagina con el titulo de la empresa */
+}
+.finalPag__logo {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 12px;
+}
+.finalPag__logo h2 {
+  color: white;
+  font-weight: 800;
+  margin: 0;
+  font-size: 20px;
+}
+.finalPag__logo-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(to right, #2563EB, #9333EA);
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.finalPag__descripcion {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 500px;
+}
+.finalPag {
+  /* iconos personalizados de las redes sociales */
+}
+.finalPag__redesS {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.finalPag__redesS-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+.finalPag__redesS-item:hover {
+  background-color: #2563EB;
+}
+.finalPag__redesS-item i {
+  font-size: 14px;
+}
+.finalPag {
+  /* seccion final de reserva de derecho */
+}
+.finalPag__copy {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  /* logo oficial DV */
+}
+.finalPag__copy img {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+/* titulo y parrafo bajo el banner principal que invita a nuestros clientes 
+a revisar las caracteristicas mas abajo  */
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 2rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .info {
+    padding: 3rem 2rem;
+  }
+}
+@media (min-width: 992px) {
+  .info {
+    padding: 4rem 2rem;
+  }
+}
+.info__titulo {
+  font-family: sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+.info p {
+  font-family: sans-serif;
+  font-size: 36px;
+  color: #4B5563;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+.beneficios-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 2rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .beneficios-container {
+    padding: 3rem 2rem;
+  }
+}
+@media (min-width: 992px) {
+  .beneficios-container {
+    padding: 4rem 2rem;
+  }
+}
+.beneficios-container {
+  /* grid para el modelo de 3 columnas y 2 filas agrupando nuestras cards */
+}
+.beneficios-container .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+.beneficios-container .col-md-4 {
+  width: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+  display: flex;
+}
+@media (min-width: 768px) {
+  .beneficios-container .col-md-4 {
+    flex: 0 0 33.33%;
+    max-width: 33.33%;
+  }
+}
+.beneficios-container {
+  /* card sobre los 6 beneficios, agrupado en col3 y row2 */
+}
+.beneficios-container__card {
+  background-color: #DBEAFE;
+  border-radius: 20px;
+  padding: 24px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+@media (min-width: 768px) {
+  .beneficios-container__card {
+    padding: 32px;
+  }
+}
+.beneficios-container__card:hover {
+  background-color: #D1D5DB;
+  box-shadow: 0 12px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+.beneficios-container__card {
+  /* dentro de nuestra card, agregamos iconos personalizados con gradiante acorde al tema principal de la pagina */
+}
+.beneficios-container__card-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(to right, #2563EB, #9333EA);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.beneficios-container__card-icon i {
+  color: white;
+  font-size: 20px;
+  display: block;
+}
+.beneficios-container__card h3 {
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: black;
+  margin: 0 0 12px 0;
+  line-height: 1.3;
+  white-space: normal;
+}
+@media (min-width: 768px) {
+  .beneficios-container__card h3 {
+    font-size: 22px;
+  }
+}
+.beneficios-container__card p {
+  font-family: sans-serif;
+  font-size: 36px;
+  color: #4B5563;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #374151;
+  margin: 0;
+  white-space: normal;
+}
+@media (min-width: 768px) {
+  .beneficios-container__card p {
+    font-size: 15px;
+  }
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+.bannermedio {
+  background: linear-gradient(to top, #DBEAFE, white);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 2rem 1.5rem;
+  border-radius: 24px;
+  margin: 1rem;
+}
+@media (min-width: 768px) {
+  .bannermedio {
+    padding: 3rem 2rem;
+    margin: 1.5rem;
+  }
+}
+@media (min-width: 992px) {
+  .bannermedio {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 30px;
+    padding: 4rem 2rem;
+    margin: 2rem;
+  }
+}
+.bannermedio__img {
+  grid-column: 1/3;
+  grid-row: 1/3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (min-width: 992px) {
+  .bannermedio__img {
+    grid-column: 1/3;
+    grid-row: 1/3;
+  }
+}
+.bannermedio__img img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 36px;
+}
+.bannermedio {
+  /* contenido del banner */
+}
+@media (min-width: 992px) {
+  .bannermedio__content {
+    grid-column: 3/5;
+    grid-row: 1;
+  }
+}
+.bannermedio__content h2 {
+  font-family: sans-serif;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+  font-size: 24px;
+}
+@media (min-width: 768px) {
+  .bannermedio__content h2 {
+    font-size: 30px;
+  }
+}
+@media (min-width: 992px) {
+  .bannermedio__content h2 {
+    font-size: 36px;
+  }
+}
+.bannermedio__content p {
+  font-family: sans-serif;
+  color: #4B5563;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  font-size: 16px;
+}
+@media (min-width: 768px) {
+  .bannermedio__content p {
+    font-size: 20px;
+  }
+}
+@media (min-width: 992px) {
+  .bannermedio__content p {
+    font-size: 24px;
+  }
+}
+.bannermedio {
+  /* seccion de cards dentro de nuestro banner */
+}
+.bannermedio__cards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (min-width: 768px) {
+  .bannermedio__cards {
+    gap: 20px;
+  }
+}
+@media (min-width: 992px) {
+  .bannermedio__cards {
+    grid-column: 3/5;
+    grid-row: 2;
+  }
+}
+.bannermedio__card {
+  flex: 0 0 calc(50% - 10px);
+  background-color: white;
+  border-radius: 20px;
+  padding: 14px;
+}
+@media (min-width: 768px) {
+  .bannermedio__card {
+    flex: 0 0 calc(50% - 10px);
+    padding: 20px;
+  }
+}
+.bannermedio__card .text-gradient {
+  background: linear-gradient(to right, #2563EB, #9333EA);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+.res-clientes {
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 2rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .res-clientes {
+    padding: 3rem 2rem;
+  }
+}
+@media (min-width: 992px) {
+  .res-clientes {
+    padding: 4rem 2rem;
+  }
+}
+.res-clientes__info {
+  /* solo lo especifico de info  */
+}
+.res-clientes__info-title {
+  font-family: sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+.res-clientes__info-descripcion {
+  font-family: sans-serif;
+  font-size: 36px;
+  color: #4B5563;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+.res-clientes {
+  /* cards responsiva de la seccion testimonio */
+}
+.res-clientes__cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .res-clientes__cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+}
+@media (min-width: 992px) {
+  .res-clientes__cards {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 30px;
+  }
+}
+.res-clientes {
+  /* contenedor card con los detalles de las 5 estrellas */
+}
+.res-clientes__card {
+  display: flex;
+  flex-direction: column;
+  background-color: #DBEAFE;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.res-clientes__card:hover {
+  box-shadow: 0 12px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+.res-clientes__star {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+.res-clientes__star-icon {
+  color: rgb(255, 212, 59);
+}
+.res-clientes {
+  /* seccion de testimonio, imagen, nombre y profesion */
+}
+.res-clientes__testi {
+  margin-bottom: 15px;
+}
+.res-clientes__testi p {
+  margin: 0;
+  line-height: 1.5;
+}
+.res-clientes__autor {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  align-items: start;
+}
+.res-clientes__autor img {
+  width: 50px;
+  height: 50px;
+  border-radius: 36px;
+  flex-shrink: 0;
+}
+.res-clientes__autor-info {
+  display: flex;
+  flex-direction: column;
+}
+.res-clientes__autor-info h4 {
+  margin: 0;
+}
+.res-clientes__autor-info p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+/* llamada directa a la carpeta abstract donde se encuentra index que redirige a mixin y variable para su uso */
+/* banner final con modelo responsivo */
+.bannerFinal {
+  background: linear-gradient(to right, #2563EB, #9333EA);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 2rem 1.5rem;
+  border-radius: 24px;
+  margin: 1rem;
+  overflow: hidden;
+}
+@media (min-width: 768px) {
+  .bannerFinal {
+    padding: 3rem 2rem;
+    margin: 1.5rem;
+    gap: 24px;
+  }
+}
+@media (min-width: 992px) {
+  .bannerFinal {
+    flex-direction: row;
+    gap: 30px;
+    padding: 4rem 0 4rem 4rem;
+    margin: 2rem;
+  }
+}
+.bannerFinal__izq {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  flex: 1;
+  gap: 30px;
+  max-width: 100%;
+}
+@media (min-width: 992px) {
+  .bannerFinal__izq {
+    gap: 30px;
+    max-width: 55%;
+  }
+}
+.bannerFinal {
+  /* seccion de titulo y parrafo alentando al cliente a unirse a nuestra plataforma */
+}
+.bannerFinal__cont h2 {
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+@media (min-width: 768px) {
+  .bannerFinal__cont h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+}
+@media (min-width: 992px) {
+  .bannerFinal__cont h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+  }
+}
+.bannerFinal__cont p {
+  color: white;
+  font-size: 15px;
+  font-weight: 300;
+  opacity: 0.9;
+}
+@media (min-width: 768px) {
+  .bannerFinal__cont p {
+    font-size: 18px;
+  }
+}
+@media (min-width: 992px) {
+  .bannerFinal__cont p {
+    font-size: 24px;
+  }
+}
+.bannerFinal {
+  /* seccion de botones para demo y inscripcion */
+}
+.bannerFinal__accion {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .bannerFinal__accion {
+    flex-direction: row;
+    gap: 2rem;
+    align-items: center;
+  }
+}
+@media (min-width: 992px) {
+  .bannerFinal__accion {
+    gap: 7rem;
+  }
+}
+.bannerFinal__boton {
+  border-radius: 50px;
+}
+@media (min-width: 768px) {
+  .bannerFinal__boton {
+    width: auto;
+  }
+}
+.bannerFinal__boton--primary .btn {
+  background-color: white;
+  color: #2563EB;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50px;
+}
+.bannerFinal__boton--primary:hover {
+  background-color: #f0f0f0;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  transform: translate(-2px);
+}
+.bannerFinal__boton--secondary .btn {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.bannerFinal__boton--secondary .btn:hover {
+  background-color: white;
+  color: #2563EB;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+.bannerFinal {
+  /* imagen referencial   */
+}
+.bannerFinal__img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.bannerFinal__img img {
+  max-width: 70%;
+  height: auto;
+  display: block;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+@media (min-width: 992px) {
+  .bannerFinal__img img {
+    max-width: 40%;
+  }
+}
+.bannerFinal__img img:hover {
+  transform: scale(1.05);
+}
+
+/*# sourceMappingURL=main.css.map */

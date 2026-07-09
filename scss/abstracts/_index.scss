@@ -1,0 +1,4 @@
+/* reenvia el contenido de variable y mixins para cualquiera que use
+la seccion _index.scss, sin necesidad de escribir en todos la ruta de mixin y variable */
+@forward 'variable';
+@forward 'mixins';

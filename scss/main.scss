@@ -1,0 +1,14 @@
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+
+@use 'abstracts';
+@use 'base/reset'; 
+@use 'layout/header';
+@use 'layout/hero'; 
+@use 'layout/footer'; 
+@use 'components/features';  
+@use 'components/beneficios'; 
+@use 'components/bannermedio'; 
+@use 'components/resclientes';
+@use 'components/bannerfinal';  
